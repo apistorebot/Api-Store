@@ -21,7 +21,7 @@ from urllib.parse import urljoin, urlparse, parse_qs
 # ==========================================
 # Configuration (Token & Owner ID)
 # ==========================================
-TOKEN = "8847348989:AAEZC5aIDIOFAYGZTFy1fnrWCeMB342_Xyg"  # Set a freshly rotated token from @BotFather
+TOKEN = "9107434537:AAHH13WRHOut7CrdpT6gkx9xJG9PoS4QiYM"  # Set a freshly rotated token from @BotFather
 BASE_URL = f"https://api.telegram.org/bot{TOKEN}"
 FILE_URL = f"https://api.telegram.org/file/bot{TOKEN}/"
 
